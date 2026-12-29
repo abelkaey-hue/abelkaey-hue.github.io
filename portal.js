@@ -38,7 +38,7 @@
   }
 ];
   const CONFIG = {
-  "pinHash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+  "pinHash": "a1fb4e703a9ef1fa4936801721ff285a97ac85330856674412e054892afe6972",
   "announcement": {
     "enabled": true,
     "text": "Bliss POS Public Beta is live. Free for testing!"
